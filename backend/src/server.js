@@ -30,6 +30,8 @@ app.use(rateLimiter);
 //   next();
 // });
 
+
+
 app.use("/api/notes", notesRoutes);
 
 if (process.env.NODE_ENV === "production") {
